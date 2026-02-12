@@ -1,0 +1,25 @@
+[
+	{
+		"__TYPE__": "SharedSliceContent",
+		"variation": "default",
+		"primary": {
+			"main_text": {
+				"__TYPE__": "FieldContent",
+				"value": "proud",
+				"type": "Text"
+			},
+			"aboutus": {
+				"__TYPE__": "StructuredTextContent",
+				"value": [
+					{
+						"type": "heading1",
+						"content": {
+							"text": "Offer"
+						}
+					}
+				]
+			}
+		},
+		"items": []
+	}
+]

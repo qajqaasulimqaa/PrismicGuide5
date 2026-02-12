@@ -1,0 +1,35 @@
+{
+  "id": "intro",
+  "type": "SharedSlice",
+  "name": "Intro",
+  "description": "Intro",
+  "variations": [
+    {
+      "id": "default",
+      "name": "Default",
+      "docURL": "...",
+      "version": "initial",
+      "description": "Default",
+      "imageUrl": "",
+      "primary": {
+        "main_text": {
+          "type": "Text",
+          "config": {
+            "label": "main_text",
+            "placeholder": ""
+          }
+        },
+        "aboutus": {
+          "type": "StructuredText",
+          "config": {
+            "label": "Aboutus",
+            "placeholder": "",
+            "allowTargetBlank": true,
+            "multi": "heading1,heading2,heading3"
+          }
+        }
+      },
+      "items": {}
+    }
+  ]
+}

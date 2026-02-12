@@ -1,0 +1,31 @@
+[
+	{
+		"__TYPE__": "SharedSliceContent",
+		"variation": "default",
+		"primary": {
+			"introduction": {
+				"__TYPE__": "StructuredTextContent",
+				"value": [
+					{
+						"type": "paragraph",
+						"content": {
+							"text": "Ea voluptate sint aliquip."
+						}
+					}
+				]
+			},
+			"small_introduction": {
+				"__TYPE__": "StructuredTextContent",
+				"value": [
+					{
+						"type": "paragraph",
+						"content": {
+							"text": "Esse deserunt minim velit amet ad. Fugiat proident dolor nisi dolore mollit adipisicing minim."
+						}
+					}
+				]
+			}
+		},
+		"items": []
+	}
+]

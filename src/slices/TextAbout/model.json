@@ -1,0 +1,37 @@
+{
+  "id": "text_about",
+  "type": "SharedSlice",
+  "name": "TextAbout",
+  "description": "TextAbout",
+  "variations": [
+    {
+      "id": "default",
+      "name": "Default",
+      "docURL": "...",
+      "version": "initial",
+      "description": "Default",
+      "imageUrl": "",
+      "primary": {
+        "introduction": {
+          "type": "StructuredText",
+          "config": {
+            "label": "introduction",
+            "placeholder": "small introductions",
+            "allowTargetBlank": true,
+            "multi": "paragraph,preformatted,heading2,heading3,heading4,heading5,heading6,strong,em,hyperlink,image,embed,list-item,o-list-item,rtl"
+          }
+        },
+        "small_introduction": {
+          "type": "StructuredText",
+          "config": {
+            "label": "small introduction",
+            "placeholder": "",
+            "allowTargetBlank": true,
+            "multi": "paragraph,preformatted,heading1,heading3,heading4,heading5,heading6,strong,em,hyperlink,image,embed,list-item,o-list-item,rtl"
+          }
+        }
+      },
+      "items": {}
+    }
+  ]
+}

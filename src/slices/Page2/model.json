@@ -1,0 +1,45 @@
+{
+  "id": "page2",
+  "type": "SharedSlice",
+  "name": "Page2",
+  "description": "Page2",
+  "variations": [
+    {
+      "id": "default",
+      "name": "Default",
+      "docURL": "...",
+      "version": "initial",
+      "description": "Default",
+      "imageUrl": "",
+      "primary": {
+        "image2": {
+          "type": "Image",
+          "config": {
+            "label": "image2",
+            "constraint": {},
+            "thumbnails": []
+          }
+        },
+        "main_text": {
+          "type": "Text",
+          "config": {
+            "label": "main_text",
+            "placeholder": ""
+          }
+        },
+        "go_back_to_main_page": {
+          "type": "Link",
+          "config": {
+            "label": "Go back to main page",
+            "placeholder": "",
+            "select": null,
+            "allowTargetBlank": true,
+            "allowText": true,
+            "repeat": false
+          }
+        }
+      },
+      "items": {}
+    }
+  ]
+}
